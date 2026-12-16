@@ -57,13 +57,6 @@ $(call soong_config_set,minigbm,mesa_module,//device/rise/spacemit/k3/mesa:libgb
 # The x100 Soong variant selects the X100 ISA and out-of-order tuning.
 TARGET_ARCH_VARIANT := x100
 
-# Bring-up only: ttyS0 is IRQ-driven and does not flush during a panic, so an
-# oops prints nothing once the console has handed over. Keeping the polling
-# earlycon registered lets console_flush_on_panic() get the backtrace out. The
-# cost is every line appearing twice, both consoles driving the same UART.
-# Drop this once the K3 boots without panicking.
-BOARD_KERNEL_CMDLINE += keep_bootcon
-
 # Kernel — the K3 distribution exports only k3-pico-itx.dtb
 TARGET_KERNEL_USE ?= mainline
 KERNEL_MODULES_PATH := device/rise/spacemit/kernel/$(TARGET_KERNEL_USE)
