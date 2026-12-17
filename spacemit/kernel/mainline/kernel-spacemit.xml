@@ -5,7 +5,7 @@
   
   <default remote="aosp" revision="main-kernel" sync-j="4"/>
   
-  <project name="android_kernel_common" path="common" remote="rise" revision="5bcddbf83cd5e978e533eb8bb20cc6a87f39ab74" upstream="android-mainline-spacemit" dest-branch="android-mainline-spacemit"/>
+  <project name="android_kernel_common" path="common" remote="rise" revision="7be06c2b758fb60abc1a837f37ee9417da038cbb" upstream="android-mainline-spacemit" dest-branch="android-mainline-spacemit"/>
   <project name="android_kernel_device" path="devices/rise" remote="rise" revision="78c614bcc829e1fa6d7175a8edcb9b847302a03f" upstream="android-17" dest-branch="android-17">
     <linkfile src="spacemit/spacemit_soc/device.bazelrc" dest="device.bazelrc"/>
   </project>
