@@ -72,6 +72,7 @@ ALLOW_MISSING_DEPENDENCIES := true
 BOARD_KERNEL_CMDLINE := init=/init
 BOARD_KERNEL_CMDLINE += firmware_class.path=/vendor/firmware
 BOARD_KERNEL_CMDLINE += deferred_probe_timeout=30
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
 
 BOARD_SEPOLICY_DIRS += device/rise/common/sepolicy/vendor
 BOARD_SEPOLICY_DIRS += hardware/generic/usb/aidl/sepolicy
