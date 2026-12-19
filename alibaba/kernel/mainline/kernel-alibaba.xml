@@ -5,7 +5,7 @@
   
   <default remote="aosp" revision="main-kernel" sync-j="4"/>
   
-  <project name="android_kernel_common" path="common" remote="rise" revision="6301c57267bf7a5da69e7a4490ad7fb6b7e64890" upstream="android-mainline-alibaba" dest-branch="android-mainline-alibaba"/>
+  <project name="android_kernel_common" path="common" remote="rise" revision="e6d2ea9522774eff2f46d6c70586cf704d0734cf" upstream="android-mainline-alibaba" dest-branch="android-mainline-alibaba"/>
   <project name="android_kernel_device" path="devices/rise" remote="rise" revision="78c614bcc829e1fa6d7175a8edcb9b847302a03f" upstream="android-17" dest-branch="android-17">
     <linkfile src="alibaba/a210/device.bazelrc" dest="device.bazelrc"/>
   </project>
